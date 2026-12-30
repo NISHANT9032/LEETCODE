@@ -42,6 +42,7 @@ Sliding Window
 | [0217-contains-duplicate](https://github.com/NISHANT9032/LEETCODE/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/NISHANT9032/LEETCODE/tree/main/0238-product-of-array-except-self/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/NISHANT9032/LEETCODE/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NISHANT9032/LEETCODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/NISHANT9032/LEETCODE/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/NISHANT9032/LEETCODE/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3524-find-x-value-of-array-i](https://github.com/NISHANT9032/LEETCODE/tree/main/3524-find-x-value-of-array-i/) | Medium |
@@ -61,6 +62,7 @@ Sliding Window
 | [0424-longest-repeating-character-replacement](https://github.com/NISHANT9032/LEETCODE/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/NISHANT9032/LEETCODE/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/NISHANT9032/LEETCODE/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NISHANT9032/LEETCODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/NISHANT9032/LEETCODE/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/NISHANT9032/LEETCODE/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 | [3731-find-missing-elements](https://github.com/NISHANT9032/LEETCODE/tree/main/3731-find-missing-elements/) | Easy |
@@ -86,6 +88,7 @@ Sliding Window
 | [0242-valid-anagram](https://github.com/NISHANT9032/LEETCODE/tree/main/0242-valid-anagram/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/NISHANT9032/LEETCODE/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/NISHANT9032/LEETCODE/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NISHANT9032/LEETCODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/NISHANT9032/LEETCODE/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3498-reverse-degree-of-a-string](https://github.com/NISHANT9032/LEETCODE/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/NISHANT9032/LEETCODE/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
@@ -132,6 +135,7 @@ Sliding Window
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NISHANT9032/LEETCODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/NISHANT9032/LEETCODE/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
